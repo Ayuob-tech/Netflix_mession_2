@@ -1,0 +1,38 @@
+body { margin: 0; font-family: Arial, sans-serif; } 
+
+/* LOGIN PAGE */ 
+body.login { background: url("https://oyster.ignimgs.com/wordpress/stg.ign.com/2019/11/Netflix_3.jpg") no-repeat center center fixed; background-size: cover; color: white; min-height: 100vh; } 
+.overlay { background: rgba(0, 0, 0, 0.418); width: 100%; height: 100vh; display: flex; flex-direction: column; } 
+.logo { color: #e50914; font-size: 36px; font-weight: bold; padding: 20px 50px; } 
+.container { flex: 1; display: flex; justify-content: center; align-items: center; } 
+.login-box { background: rgba(0,0,0,0.85); padding: 50px; width: 350px; border-radius: 10px; box-shadow: 0 0 20px rgba(0,0,0,0.5); } 
+.login-box h2 { text-align: center; margin-bottom: 25px; } 
+.login-box input { width: 80%; padding: 8px; margin: 10px 0 ; background: #333; border: none; color: white; border-radius: 5px; } 
+.login-box input:focus { background: #444; outline: none; } 
+.login-box button { width: 85%; padding: 8px; margin: 15px 0; background: #e50914; border: none; color: white; border-radius: 5px; cursor: pointer; } 
+.login-box button:hover { background: #ff1f1f; } 
+.options { display: flex; justify-content: space-between; font-size: 13px; color: #bbb; } 
+.footer { text-align: center; color: #777; font-size: 12px; margin-top: 20px; } 
+
+/* PROFILES PAGE */ 
+body.profiles { background: url("https://cdn.salla.sa/lGNNjy/ab32e1f1-87fa-4c92-918a-e1f01df93ca5-1000x562.5-HgmPEsf2mTSrCij2x2ak3DFrLfWjVXlrVEtp6Y0b.jpg") no-repeat center center fixed; background-size: cover; min-height: 100vh; color: white; display: flex; flex-direction: column; justify-content: center; } 
+body.profiles::before { content: ""; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.55); } 
+h1 { font-size: 55px; text-align: center; position: relative; z-index: 2; margin-bottom: 30px; font-weight: 300; letter-spacing: 2px; } 
+.container-profiles { display: flex; justify-content: center; align-items: center; gap: 50px; flex-wrap: wrap; position: relative; z-index: 2; } 
+.profile { text-align: center; cursor: pointer; transition: transform 0.3s ease; text-decoration: none; } 
+.profile img { width: 150px; height: 240px; border-radius: 10px; transition: 0.3s; box-shadow: 0 10px 25px rgba(0,0,0,0.5); object-fit: cover; } 
+.profile:hover { transform: scale(1.1); } 
+.profile:hover img { border: 3px solid white; } 
+.profile p { margin-top: 10px; color: #bbb; font-size: 16px; } 
+.profile:hover p { color: white; } 
+.manage { margin: 50px auto 0; padding: 12px 35px; border: 2px solid #666; color: #bbb; border-radius: 5px; cursor: pointer; position: relative; z-index: 2; transition: 0.3s; background: transparent; } 
+.manage:hover { border-color: white; color: white; background: rgba(255,255,255,0.05); } 
+
+/* Menu/Feed Page */ 
+body.menu { margin: 0; font-family: Arial; background: url("https://wallpaperaccess.com/full/712404.jpg") no-repeat center center/cover; min-height: 100vh; } 
+.navbar { position: fixed; top: 0; left:0; width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 10px 50px; background: linear-gradient(to bottom, rgba(0,0,0,0.85), transparent); z-index: 100; box-sizing: border-box; } 
+.nav-left { display: flex; align-items: center; } 
+.menu-links li { color: #e5e5e5; font-size: 16px; cursor: pointer; } 
+.menu-links li:hover { color: #b3b3b3; } 
+.nav-right { display: flex; align-items: center; } 
+.avatar { width: 30px; border-radius: 6px; }
